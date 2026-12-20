@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hey all, I'm ViniciusLauritsen7512 🎯
 
-<!--
-**ViniciusLauritsen7512/ViniciusLauritsen7512** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer. One more refactor.
 
-Here are some ideas to get you started:
+I'm a DevOps engineer. Hello, world. Writing from Spain.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- 🔭 Currently building a bot for personal use
+- 💬 Ask me about Python
+- 🌱 Learning Turkish and Malay
+
+## Toolbox
+
+- `Haskell`
+- `C++ & Python`
+- `Go`
+- `TypeScript, React & Node.js`
+- `Python & Django`
+- `Rust & Linux`
+
+_Have a good one!_
